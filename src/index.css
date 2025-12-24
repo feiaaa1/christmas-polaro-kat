@@ -1,0 +1,184 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Christmas Theme Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&family=Mountains+of+Christmas&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Mountains+of+Christmas&display=swap");
+
+body {
+	margin: 0;
+	font-family: "Mountains of Christmas", cursive;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+/* Custom Christmas Fonts */
+.font-christmas {
+	font-family: "Mountains of Christmas", cursive;
+}
+
+.font-handwriting {
+	font-family: "Caveat", cursive;
+}
+
+/* Christmas Animations */
+@keyframes twinkle {
+	0%,
+	100% {
+		opacity: 1;
+	}
+	50% {
+		opacity: 0.5;
+	}
+}
+
+@keyframes float {
+	0%,
+	100% {
+		transform: translateY(0px);
+	}
+	50% {
+		transform: translateY(-10px);
+	}
+}
+
+.animate-twinkle {
+	animation: twinkle 2s ease-in-out infinite;
+}
+
+.animate-float {
+	animation: float 3s ease-in-out infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+	width: 8px;
+}
+
+::-webkit-scrollbar-track {
+	background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+	background: #dc2626;
+	border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+	background: #ef4444;
+}
+
+/* Button Glow Effects */
+.btn-glow {
+	box-shadow: 0 0 20px rgba(239, 68, 68, 0.5);
+	transition: all 0.3s ease;
+}
+
+.btn-glow:hover {
+	box-shadow: 0 0 30px rgba(239, 68, 68, 0.8);
+}
+
+/* Photo Border Effects */
+.photo-border {
+	border: 4px solid #15803d;
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+	transition: all 0.3s ease;
+}
+
+.photo-border:hover {
+	border-color: #22c55e;
+	box-shadow: 0 8px 30px rgba(34, 197, 94, 0.4);
+}
+
+/* Camera Glow */
+.camera-glow {
+	box-shadow: 0 0 40px rgba(220, 38, 38, 0.6);
+}
+
+/* Snowflake Animation Enhancements */
+@keyframes fallAndRotate {
+	0% {
+		transform: translateY(-10px) rotate(0deg);
+		opacity: 0;
+	}
+	10% {
+		opacity: 0.8;
+	}
+	90% {
+		opacity: 0.8;
+	}
+	100% {
+		transform: translateY(100vh) rotate(360deg);
+		opacity: 0;
+	}
+}
+
+/* Debug Info Styling */
+.debug-info {
+	font-family: "Courier New", monospace;
+	font-size: 11px;
+	background: rgba(153, 27, 27, 0.9);
+	border: 2px solid #fbbf24;
+	border-radius: 8px;
+	padding: 12px;
+	color: #fef3c7;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* Drag Handle Cursor */
+.drag-handle {
+	cursor: grab;
+}
+
+.drag-handle:active {
+	cursor: grabbing;
+}
+
+/* Loading Spinner for Camera */
+@keyframes pulse-ring {
+	0% {
+		transform: scale(0.8);
+		opacity: 0.5;
+	}
+	100% {
+		transform: scale(1.2);
+		opacity: 0;
+	}
+}
+
+.loading-pulse::before {
+	content: "";
+	position: absolute;
+	inset: -4px;
+	border-radius: 50%;
+	border: 2px solid #fbbf24;
+	animation: pulse-ring 1.5s ease-out infinite;
+}
+
+/* Text Glitter Effect */
+.text-glitter {
+	text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #e60073, 0 0 40px #e60073;
+}
+
+/* Holiday Card Background Pattern */
+.holiday-pattern {
+	background-image: repeating-linear-gradient(
+			45deg,
+			transparent,
+			transparent 10px,
+			rgba(220, 38, 38, 0.05) 10px,
+			rgba(220, 38, 38, 0.05) 20px
+		),
+		repeating-linear-gradient(
+			-45deg,
+			transparent,
+			transparent 10px,
+			rgba(34, 197, 94, 0.05) 10px,
+			rgba(34, 197, 94, 0.05) 20px
+		);
+}
